@@ -3,7 +3,8 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return '<h1>Innovartus SaaS App - Live</h1>'
+    return '<h1>This is the update - CI/CD Worked</h1>'
+
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
